@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#7cff4f" />
+    <title>DAWpup - offline</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --accent: #7cff4f;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: radial-gradient(circle at 50% 0%, rgba(124, 255, 79, 0.12), transparent 55%), #121315;
+        color: #d9dce1;
+        font: 500 14px/1.6 'Inter', system-ui, sans-serif;
+        text-align: center;
+      }
+      main {
+        max-width: 420px;
+        padding: 32px 24px;
+      }
+      h1 {
+        font: 900 30px/1 'Inter', system-ui, sans-serif;
+        font-style: italic;
+        letter-spacing: 0.1em;
+        margin: 0 0 6px;
+        background: linear-gradient(180deg, #f2ffe9, #aaff7e 30%, #38d34f 60%, #0f7a34 80%, #baff9a);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .sub {
+        font: 700 9px/1 ui-monospace, monospace;
+        letter-spacing: 0.18em;
+        color: var(--accent);
+        margin-bottom: 18px;
+      }
+      p {
+        margin: 0 0 14px;
+        color: #8d939c;
+      }
+      button {
+        font: 700 12px 'Inter', system-ui, sans-serif;
+        padding: 9px 18px;
+        border-radius: 4px;
+        border: 1px solid rgba(124, 255, 79, 0.5);
+        background: rgba(124, 255, 79, 0.1);
+        color: var(--accent);
+        cursor: pointer;
+      }
+      button:hover {
+        background: rgba(124, 255, 79, 0.2);
+      }
+      .note {
+        margin-top: 18px;
+        font-size: 11px;
+        color: #626873;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>DAWpup</h1>
+      <p>This page has not been cached yet, so DAWpup cannot start offline.</p>
+      <p>Reconnect once and open the app - after that first load every editor, synth, sampler, slicer and export runs entirely on your machine with no network at all.</p>
+      <button type="button" id="retry">Retry</button>
+      <div class="note">Your projects live in this browser's local storage; nothing is uploaded.</div>
+    </main>
+    <script src="/offline.js"></script>
+  </body>
+</html>

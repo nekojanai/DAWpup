@@ -1,0 +1,7 @@
+Contact: https://dawpup.nekojanai.moe/feedback
+Contact: mailto:dawpup@nekojanai.moe
+Encryption: https://dawpup.nekojanai.moe/gpg.asc
+# GPG fingerprint: 2AD2 DA70 8416 485A 81FB C014 557B A2F7 0A69 C78A
+Expires: 2027-12-31T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://dawpup.nekojanai.moe/.well-known/security.txt
